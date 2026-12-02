@@ -13,6 +13,7 @@ The Practical AI Co. is an Australian studio building websites and automation fo
 
 All of these: https://practicalaico.ai/services/
 <!-- SERVICES:START -->
+- [A chatbot for salon bookings that answers the 10pm questions.](https://practicalaico.ai/services/chatbot-for-hair-and-beauty-salons): A chatbot for hair and beauty salons: answers prices, times and aftercare from your own menu, then sends people to your booking page. From A$790 + A$190/month.
 - [A website for landscapers that lets the yards do the selling.](https://practicalaico.ai/services/website-for-landscapers): Website for Australian landscapers: projects shown by suburb, service-area pages, an enquiry form that asks about the yard. From A$1,490 fixed.
 - [A website for builders and renovators that shows the job and sorts the enquiry.](https://practicalaico.ai/services/website-for-builders): Website for Australian builders and renovators: projects shown properly, before and afters, an enquiry form that sorts leads. From A$1,490 fixed.
 - [Automate your quote follow-ups without losing the say on what gets sent.](https://practicalaico.ai/services/automate-quote-follow-ups): Automate quote follow-ups for your small business: every quiet quote gets a drafted nudge, held for your one-tap approval. From A$1,490 + A$490/month.
