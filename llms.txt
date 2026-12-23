@@ -13,6 +13,7 @@ The Practical AI Co. is an Australian studio building websites and automation fo
 
 All of these: https://practicalaico.ai/services/
 <!-- SERVICES:START -->
+- [An AI receptionist for mechanic workshops that takes the call while you're under the car.](https://practicalaico.ai/services/ai-receptionist-for-mechanics): AI receptionist for Australian mechanic workshops: answers 24/7, books services inside your rules, takes car-ready and quote calls. From A$1,290 + A$290/month.
 - [A website for a cleaning business that gets you a quote you can actually price.](https://practicalaico.ai/services/website-for-cleaners): Website for Australian cleaning businesses: a quote form that asks size and frequency, clear service areas, trust details up front. From A$1,490 fixed.
 - [A website for your café that gets the menu, the hours and the catering order right.](https://practicalaico.ai/services/website-for-cafes): A website for your café with a menu people can read on a phone, correct hours and a catering enquiry form. Five pages, from A$1,490 fixed.
 - [A chatbot for your restaurant website that answers before the phone rings mid-service.](https://practicalaico.ai/services/chatbot-for-cafes-and-restaurants): A chatbot for Australian cafés and restaurants: hours, menu, dietary and functions questions answered from your own words. From A$790 + A$190/month.
