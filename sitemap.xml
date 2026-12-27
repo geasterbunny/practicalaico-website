@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://practicalaico.ai/newsletter</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -561,6 +561,18 @@
   <url>
     <loc>https://practicalaico.ai/services/ai-receptionist-for-mechanics</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://practicalaico.ai/guides/chatgpt-share-screen-live-video-how-to</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://practicalaico.ai/guides/can-my-employer-see-my-ai-chats</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
