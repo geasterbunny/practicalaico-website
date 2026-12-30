@@ -13,6 +13,7 @@ The Practical AI Co. is an Australian studio building websites and automation fo
 
 All of these: https://practicalaico.ai/services/
 <!-- SERVICES:START -->
+- [Wix vs a custom website for your small business: which one do you actually need?](https://practicalaico.ai/services/wix-vs-custom-website): Wix vs a custom website for an Australian small business: three-year cost, speed, ownership, and when Wix is the right call. Our builds are from A$1,490.
 - [Automate Google review replies without sounding like a robot.](https://practicalaico.ai/services/google-review-replies-automation): Automate Google review replies without sounding like a bot: every new review gets a drafted reply, held for your one-tap approval. From A$1,490 + A$490/month.
 - [An AI receptionist for mechanic workshops that takes the call while you're under the car.](https://practicalaico.ai/services/ai-receptionist-for-mechanics): AI receptionist for Australian mechanic workshops: answers 24/7, books services inside your rules, takes car-ready and quote calls. From A$1,290 + A$290/month.
 - [A website for a cleaning business that gets you a quote you can actually price.](https://practicalaico.ai/services/website-for-cleaners): Website for Australian cleaning businesses: a quote form that asks size and frequency, clear service areas, trust details up front. From A$1,490 fixed.
